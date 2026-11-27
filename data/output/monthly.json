@@ -60,9 +60,9 @@
       "symbol": "DOT-USD",
       "sector": "Crypto",
       "returns": {
-        "daily": 3.048475089954894,
-        "weekly": 1.4917630019778416,
-        "monthly": -29.001654089371765
+        "daily": 4.489307748200422,
+        "weekly": 4.046822007093076,
+        "monthly": -27.214268022743838
       }
     },
     {
@@ -75,21 +75,21 @@
       }
     },
     {
-      "symbol": "SOL-USD",
-      "sector": "Crypto",
+      "symbol": "MU.BA",
+      "sector": "CEDEAR",
       "returns": {
-        "daily": 2.045248868778282,
-        "weekly": 3.36373585958476,
-        "monthly": -25.473173353894275
+        "daily": 0.0,
+        "weekly": 0.17580872011251358,
+        "monthly": -26.929982046678635
       }
     },
     {
       "symbol": "DOGE-USD",
       "sector": "Crypto",
       "returns": {
-        "daily": 2.718650092019681,
-        "weekly": 4.542776262288339,
-        "monthly": -24.880202516624895
+        "daily": 3.3090305539292375,
+        "weekly": 6.513891605332245,
+        "monthly": -23.46384654560747
       }
     }
   ],
@@ -135,14 +135,14 @@
       "count": 3
     },
     {
-      "sector": "CEDEAR",
-      "avg_return": -3.9590677640123118,
-      "count": 5
-    },
-    {
       "sector": "Healthcare",
       "avg_return": -4.554908266914554,
       "count": 8
+    },
+    {
+      "sector": "CEDEAR",
+      "avg_return": -5.53541580801534,
+      "count": 5
     },
     {
       "sector": "ETF",
@@ -166,7 +166,7 @@
     },
     {
       "sector": "Crypto",
-      "avg_return": -23.445730765713225,
+      "avg_return": -21.999387295141972,
       "count": 11
     }
   ],
@@ -384,35 +384,35 @@
     ],
     "Crypto": [
       {
-        "symbol": "BNB-USD",
-        "return": -20.62632903787539,
-        "type": "Unknown"
-      },
-      {
         "symbol": "LINK-USD",
-        "return": -21.241229672995964,
+        "return": -18.46059660117474,
         "type": "Unknown"
       },
       {
-        "symbol": "BTC-USD",
-        "return": -21.647969136918498,
+        "symbol": "BNB-USD",
+        "return": -19.887657832952577,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "LTC-USD",
+        "return": -20.037048750857966,
         "type": "Unknown"
       }
     ],
     "CEDEAR": [
       {
         "symbol": "SPY.BA",
-        "return": 3.2504780114722687,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "QQQ.BA",
-        "return": 0.13071895424836555,
+        "return": 1.9598470363288767,
         "type": "Unknown"
       },
       {
         "symbol": "META.BA",
         "return": 0.0,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "GLD.BA",
+        "return": -1.269035532994922,
         "type": "Unknown"
       }
     ]

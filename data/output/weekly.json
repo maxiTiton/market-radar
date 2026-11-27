@@ -19,6 +19,15 @@
       }
     },
     {
+      "symbol": "LINK-USD",
+      "sector": "Crypto",
+      "returns": {
+        "daily": 5.012586726774315,
+        "weekly": 11.37154452694833,
+        "monthly": -18.46059660117474
+      }
+    },
+    {
       "symbol": "NKE",
       "sector": "Consumer Discretionary",
       "returns": {
@@ -34,15 +43,6 @@
         "daily": -1.18019603664965,
         "weekly": 9.92423995065228,
         "monthly": -4.919832678089431
-      }
-    },
-    {
-      "symbol": "CRM",
-      "sector": "Technology",
-      "returns": {
-        "daily": 2.0438850870874603,
-        "weekly": 9.185036012162428,
-        "monthly": -13.945975350367224
       }
     }
   ],
@@ -105,6 +105,11 @@
       "count": 5
     },
     {
+      "sector": "Crypto",
+      "avg_return": 6.276426201557272,
+      "count": 11
+    },
+    {
       "sector": "Technology",
       "avg_return": 4.87286460918249,
       "count": 16
@@ -113,11 +118,6 @@
       "sector": "Industrials",
       "avg_return": 4.733202675339143,
       "count": 6
-    },
-    {
-      "sector": "Crypto",
-      "avg_return": 4.293777042087567,
-      "count": 11
     },
     {
       "sector": "Communication Services",
@@ -133,11 +133,6 @@
       "sector": "Healthcare",
       "avg_return": 3.332758462144339,
       "count": 8
-    },
-    {
-      "sector": "CEDEAR",
-      "avg_return": 3.120694383239997,
-      "count": 4
     },
     {
       "sector": "Financials",
@@ -168,6 +163,11 @@
       "sector": "Energy",
       "avg_return": 1.0120227590784503,
       "count": 5
+    },
+    {
+      "sector": "CEDEAR",
+      "avg_return": 0.7141286644809897,
+      "count": 4
     }
   ],
   "top_by_sector": {
@@ -385,34 +385,34 @@
     "Crypto": [
       {
         "symbol": "LINK-USD",
-        "return": 7.573584435718317,
+        "return": 11.37154452694833,
         "type": "Unknown"
       },
       {
         "symbol": "LTC-USD",
-        "return": 7.451220709572359,
+        "return": 9.805665308253664,
         "type": "Unknown"
       },
       {
-        "symbol": "XRP-USD",
-        "return": 5.275655107132571,
+        "symbol": "ETH-USD",
+        "return": 6.647875819703142,
         "type": "Unknown"
       }
     ],
     "CEDEAR": [
       {
-        "symbol": "MU.BA",
-        "return": 6.481481481481488,
-        "type": "Unknown"
-      },
-      {
         "symbol": "SPY.BA",
-        "return": 3.398755385351837,
+        "return": 2.106270943034949,
         "type": "Unknown"
       },
       {
         "symbol": "QQQ.BA",
-        "return": 2.087960906263886,
+        "return": 0.4886717014660258,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "MU.BA",
+        "return": 0.17580872011251358,
         "type": "Unknown"
       }
     ]
