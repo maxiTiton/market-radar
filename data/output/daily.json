@@ -1,418 +1,418 @@
 {
   "top_movers": [
     {
-      "symbol": "LINK-USD",
-      "sector": "Crypto",
+      "symbol": "MU",
+      "sector": "Technology",
       "returns": {
-        "daily": 5.012586726774315,
-        "weekly": 11.37154452694833,
-        "monthly": -18.46059660117474
+        "daily": 7.600833631107062,
+        "weekly": 8.820709757616996,
+        "monthly": -26.876820382489008
+      }
+    },
+    {
+      "symbol": "GDX",
+      "sector": "Commodity",
+      "returns": {
+        "daily": 7.1592921359104,
+        "weekly": 15.760231781893008,
+        "monthly": 2.7111221514715567
+      }
+    },
+    {
+      "symbol": "QCOM",
+      "sector": "Technology",
+      "returns": {
+        "daily": 6.290762706022157,
+        "weekly": 19.56115869913788,
+        "monthly": 8.78694798001829
+      }
+    },
+    {
+      "symbol": "SLV",
+      "sector": "Commodity",
+      "returns": {
+        "daily": 6.199469397181145,
+        "weekly": 6.5728975519075306,
+        "monthly": -11.659186381496077
+      }
+    },
+    {
+      "symbol": "INTC",
+      "sector": "Technology",
+      "returns": {
+        "daily": 5.37910820545775,
+        "weekly": 11.934483019240716,
+        "monthly": -12.71289589229746
+      }
+    }
+  ],
+  "bottom_movers": [
+    {
+      "symbol": "USO",
+      "sector": "Commodity",
+      "returns": {
+        "daily": -1.515472961925235,
+        "weekly": -1.3320923478536084,
+        "monthly": -18.397202642735834
       }
     },
     {
       "symbol": "DOT-USD",
       "sector": "Crypto",
       "returns": {
-        "daily": 4.489307748200422,
-        "weekly": 4.046822007093076,
-        "monthly": -27.214268022743838
+        "daily": -1.491910441722888,
+        "weekly": -1.491910441722888,
+        "monthly": -30.006394080756806
       }
     },
     {
-      "symbol": "LTC-USD",
+      "symbol": "ETH-USD",
       "sector": "Crypto",
       "returns": {
-        "daily": 4.23929654291566,
-        "weekly": 9.805665308253664,
-        "monthly": -20.037048750857966
+        "daily": -1.4695304441688428,
+        "weekly": -1.4695304441688428,
+        "monthly": -26.181708427912742
       }
     },
     {
-      "symbol": "ADA-USD",
+      "symbol": "BTC-USD",
       "sector": "Crypto",
       "returns": {
-        "daily": 3.861803308268219,
-        "weekly": 5.933062547214218,
-        "monthly": -21.459476408414613
+        "daily": -0.9689444699646388,
+        "weekly": -0.9689444699646388,
+        "monthly": -22.633506557133586
       }
     },
     {
-      "symbol": "SOL-USD",
-      "sector": "Crypto",
+      "symbol": "ABBV",
+      "sector": "Healthcare",
       "returns": {
-        "daily": 3.674729853944836,
-        "weekly": 6.156572603279109,
-        "monthly": -23.459495557544752
-      }
-    }
-  ],
-  "bottom_movers": [
-    {
-      "symbol": "ORCL",
-      "sector": "Technology",
-      "returns": {
-        "daily": -5.132422599618291,
-        "weekly": 2.658360260016157,
-        "monthly": -20.50202899742153
-      }
-    },
-    {
-      "symbol": "MU",
-      "sector": "Technology",
-      "returns": {
-        "daily": -4.531665955806085,
-        "weekly": 1.1337050888398092,
-        "monthly": -32.04218113383528
-      }
-    },
-    {
-      "symbol": "NVDA",
-      "sector": "Technology",
-      "returns": {
-        "daily": -3.912988569951603,
-        "weekly": 18.93571616634255,
-        "monthly": -27.042609706286946
-      }
-    },
-    {
-      "symbol": "AMZN",
-      "sector": "Technology",
-      "returns": {
-        "daily": -3.1154626895713577,
-        "weekly": -0.9683228982721892,
-        "monthly": 1.6975188136705954
-      }
-    },
-    {
-      "symbol": "GOOGL",
-      "sector": "Technology",
-      "returns": {
-        "daily": -2.1322278981311005,
-        "weekly": 2.9439471171305964,
-        "monthly": -2.40851569560373
+        "daily": -0.882914291807857,
+        "weekly": 1.9846234917951122,
+        "monthly": -1.0207228512682853
       }
     }
   ],
   "sector_ranking": [
     {
-      "sector": "Crypto",
-      "avg_return": 3.179005824050535,
-      "count": 11
-    },
-    {
-      "sector": "Consumer Discretionary",
-      "avg_return": 1.8967853630521738,
-      "count": 5
-    },
-    {
       "sector": "Commodity",
-      "avg_return": 1.8925580464147316,
+      "avg_return": 2.8842350028297514,
       "count": 5
     },
     {
-      "sector": "Energy",
-      "avg_return": 1.1149685418250077,
-      "count": 5
-    },
-    {
-      "sector": "Communication Services",
-      "avg_return": 1.0882412485634874,
-      "count": 4
+      "sector": "Technology",
+      "avg_return": 2.8759973675302195,
+      "count": 16
     },
     {
       "sector": "Automotive",
-      "avg_return": 0.8964922682981843,
+      "avg_return": 2.6599135462967105,
       "count": 3
     },
     {
-      "sector": "Utilities",
-      "avg_return": 0.8495441003667392,
-      "count": 2
-    },
-    {
-      "sector": "Financials",
-      "avg_return": 0.3920767159995046,
-      "count": 9
-    },
-    {
-      "sector": "Real Estate",
-      "avg_return": 0.36743330844707933,
-      "count": 2
-    },
-    {
       "sector": "Industrials",
-      "avg_return": 0.3254576228340707,
-      "count": 6
-    },
-    {
-      "sector": "Consumer Staples",
-      "avg_return": 0.12644633679648187,
+      "avg_return": 1.8120269278704286,
       "count": 6
     },
     {
       "sector": "ETF",
-      "avg_return": -0.06148191080984744,
+      "avg_return": 1.767104936294248,
       "count": 10
     },
     {
-      "sector": "Healthcare",
-      "avg_return": -0.5139518499408052,
-      "count": 8
+      "sector": "Financials",
+      "avg_return": 1.3323874728717926,
+      "count": 9
     },
     {
-      "sector": "CEDEAR",
-      "avg_return": -0.8108001987185753,
+      "sector": "Energy",
+      "avg_return": 1.2065420184023745,
+      "count": 5
+    },
+    {
+      "sector": "Communication Services",
+      "avg_return": 1.197284666217402,
       "count": 4
     },
     {
-      "sector": "Technology",
-      "avg_return": -0.9279794463160371,
-      "count": 16
+      "sector": "CEDEAR",
+      "avg_return": 1.112299856645954,
+      "count": 4
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "avg_return": 0.8051723956958255,
+      "count": 5
+    },
+    {
+      "sector": "Consumer Staples",
+      "avg_return": 0.6432203938827504,
+      "count": 6
+    },
+    {
+      "sector": "Healthcare",
+      "avg_return": 0.6372746092760632,
+      "count": 8
+    },
+    {
+      "sector": "Crypto",
+      "avg_return": 0.18504142479722863,
+      "count": 11
+    },
+    {
+      "sector": "Utilities",
+      "avg_return": 0.09991436480398797,
+      "count": 2
+    },
+    {
+      "sector": "Real Estate",
+      "avg_return": 0.060605660647922166,
+      "count": 2
     }
   ],
   "top_by_sector": {
     "Technology": [
       {
-        "symbol": "META",
-        "return": 3.4027342367154434,
+        "symbol": "MU",
+        "return": 7.600833631107062,
         "type": "Unknown"
       },
       {
         "symbol": "QCOM",
-        "return": 2.242966050953221,
+        "return": 6.290762706022157,
         "type": "Unknown"
       },
       {
-        "symbol": "CRM",
-        "return": 2.0438850870874603,
+        "symbol": "INTC",
+        "return": 5.37910820545775,
         "type": "Unknown"
       }
     ],
     "Automotive": [
       {
+        "symbol": "TSLA",
+        "return": 5.224386959086513,
+        "type": "Unknown"
+      },
+      {
         "symbol": "GM",
-        "return": 2.028666393508649,
+        "return": 1.4406466427529407,
         "type": "Unknown"
       },
       {
         "symbol": "F",
-        "return": 1.8410064480355537,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "TSLA",
-        "return": -1.18019603664965,
+        "return": 1.3147070370506775,
         "type": "Unknown"
       }
     ],
     "Financials": [
       {
-        "symbol": "MA",
-        "return": 1.9353095598773518,
+        "symbol": "MS",
+        "return": 1.987467484572969,
         "type": "Unknown"
       },
       {
-        "symbol": "V",
-        "return": 1.825907167193619,
+        "symbol": "JPM",
+        "return": 1.9637562077654103,
         "type": "Unknown"
       },
       {
-        "symbol": "AXP",
-        "return": 1.2182904144568463,
+        "symbol": "WFC",
+        "return": 1.6555427445911874,
         "type": "Unknown"
       }
     ],
     "Healthcare": [
       {
-        "symbol": "UNH",
-        "return": 1.2606755285589522,
-        "type": "Unknown"
-      },
-      {
         "symbol": "CVS",
-        "return": 0.458538983755985,
+        "return": 1.9121676516673958,
         "type": "Unknown"
       },
       {
-        "symbol": "PFE",
-        "return": 0.0,
+        "symbol": "UNH",
+        "return": 1.5078428562034007,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "AMGN",
+        "return": 1.0314543599476922,
         "type": "Unknown"
       }
     ],
     "Energy": [
       {
         "symbol": "SLB",
-        "return": 3.2560092033322885,
+        "return": 2.267103181663477,
         "type": "Unknown"
       },
       {
-        "symbol": "OXY",
-        "return": 1.0678150682254195,
+        "symbol": "XOM",
+        "return": 1.3284354886147431,
         "type": "Unknown"
       },
       {
-        "symbol": "CVX",
-        "return": 1.063575559883101,
+        "symbol": "COP",
+        "return": 1.3183222655696047,
         "type": "Unknown"
       }
     ],
     "Consumer Staples": [
       {
-        "symbol": "PEP",
-        "return": 0.8760863920426631,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "PG",
-        "return": 0.44065315791550486,
-        "type": "Unknown"
-      },
-      {
         "symbol": "PM",
-        "return": 0.2011472585567109,
+        "return": 1.888018440351824,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "COST",
+        "return": 1.012136381423745,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "WMT",
+        "return": 0.9019269511797434,
         "type": "Unknown"
       }
     ],
     "Consumer Discretionary": [
       {
         "symbol": "NKE",
-        "return": 2.545454118635271,
+        "return": 1.800326923511153,
         "type": "Unknown"
       },
       {
         "symbol": "DIS",
-        "return": 2.5222400489835595,
+        "return": 1.3057320139907125,
         "type": "Unknown"
       },
       {
-        "symbol": "HD",
-        "return": 2.140294402433063,
+        "symbol": "SBUX",
+        "return": 0.9838548440743278,
         "type": "Unknown"
       }
     ],
     "Industrials": [
       {
-        "symbol": "UPS",
-        "return": 0.5774604160198704,
+        "symbol": "CAT",
+        "return": 3.319904304275667,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "GE",
+        "return": 2.1957193557477384,
         "type": "Unknown"
       },
       {
         "symbol": "BA",
-        "return": 0.5746087550883683,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "CAT",
-        "return": 0.5660058692556369,
+        "return": 1.6471201203267727,
         "type": "Unknown"
       }
     ],
     "Communication Services": [
       {
-        "symbol": "SPOT",
-        "return": 2.787880083125205,
-        "type": "Unknown"
-      },
-      {
         "symbol": "NFLX",
-        "return": 0.9172769242821843,
+        "return": 2.55849261347858,
         "type": "Unknown"
       },
       {
         "symbol": "T",
-        "return": 0.3933573246900135,
+        "return": 1.0448401318785994,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "SPOT",
+        "return": 0.6358859894291857,
         "type": "Unknown"
       }
     ],
     "Utilities": [
       {
         "symbol": "NEE",
-        "return": 0.9813216045000628,
+        "return": 0.19223982430986997,
         "type": "Unknown"
       },
       {
         "symbol": "DUK",
-        "return": 0.7177665962334157,
+        "return": 0.0075889052981059635,
         "type": "Unknown"
       }
     ],
     "Real Estate": [
       {
         "symbol": "AMT",
-        "return": 0.9626398781433343,
+        "return": 0.1841900128045193,
         "type": "Unknown"
       },
       {
         "symbol": "PLD",
-        "return": -0.22777326124917563,
+        "return": -0.06297869150867497,
         "type": "Unknown"
       }
     ],
     "ETF": [
       {
-        "symbol": "XLE",
-        "return": 0.7444181261538452,
+        "symbol": "EEM",
+        "return": 3.0141789046976397,
         "type": "Unknown"
       },
       {
-        "symbol": "XLF",
-        "return": 0.7128813167537995,
+        "symbol": "XLK",
+        "return": 2.798639706174022,
         "type": "Unknown"
       },
       {
-        "symbol": "IWM",
-        "return": 0.6475931623447284,
+        "symbol": "QQQ",
+        "return": 2.691148510986907,
         "type": "Unknown"
       }
     ],
     "Commodity": [
       {
         "symbol": "GDX",
-        "return": 3.5308904947283226,
+        "return": 7.1592921359104,
         "type": "Unknown"
       },
       {
-        "symbol": "USO",
-        "return": 3.29321934214708,
+        "symbol": "SLV",
+        "return": 6.199469397181145,
         "type": "Unknown"
       },
       {
-        "symbol": "DJP",
-        "return": 1.3183966401828284,
+        "symbol": "GLD",
+        "return": 2.1224557735117777,
         "type": "Unknown"
       }
     ],
     "Crypto": [
       {
-        "symbol": "LINK-USD",
-        "return": 5.012586726774315,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "DOT-USD",
-        "return": 4.489307748200422,
-        "type": "Unknown"
-      },
-      {
         "symbol": "LTC-USD",
-        "return": 4.23929654291566,
+        "return": 2.2783975799598677,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "DOGE-USD",
+        "return": 2.048417476708919,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "SOL-USD",
+        "return": 1.0252547540957835,
         "type": "Unknown"
       }
     ],
     "CEDEAR": [
       {
-        "symbol": "MU.BA",
-        "return": 0.0,
-        "type": "Unknown"
-      },
-      {
         "symbol": "GLD.BA",
-        "return": -0.4266211604095571,
+        "return": 1.7137960582690681,
         "type": "Unknown"
       },
       {
         "symbol": "SPY.BA",
-        "return": -1.2499999999999956,
+        "return": 1.4533520862634708,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "QQQ.BA",
+        "return": 1.2820512820512775,
         "type": "Unknown"
       }
     ]
