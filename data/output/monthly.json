@@ -1,208 +1,142 @@
 {
   "top_movers": [
     {
-      "symbol": "AVGO",
+      "symbol": "AAPL",
       "sector": "Technology",
       "returns": {
-        "daily": -2.713926279199763,
-        "weekly": -0.3561048801465905,
-        "monthly": 20.153395425100328
-      }
-    },
-    {
-      "symbol": "META",
-      "sector": "Technology",
-      "returns": {
-        "daily": 1.3218159313004074,
-        "weekly": 2.7482182088581775,
-        "monthly": 15.648668517239294
-      }
-    },
-    {
-      "symbol": "MU",
-      "sector": "Technology",
-      "returns": {
-        "daily": -3.2606277465820344,
-        "weekly": -4.024829456250679,
-        "monthly": 12.08686287386418
-      }
-    },
-    {
-      "symbol": "AMD",
-      "sector": "Technology",
-      "returns": {
-        "daily": -5.802667178536469,
-        "weekly": -7.253726358905121,
-        "monthly": 11.187997570179276
-      }
-    },
-    {
-      "symbol": "ORCL",
-      "sector": "Technology",
-      "returns": {
-        "daily": -2.413626812130931,
-        "weekly": -1.9923638918475373,
-        "monthly": 6.899669457387314
-      }
-    }
-  ],
-  "bottom_movers": [
-    {
-      "symbol": "CRM",
-      "sector": "Technology",
-      "returns": {
-        "daily": -0.42484946004417434,
-        "weekly": -1.8838013140405008,
-        "monthly": -19.856690497563356
-      }
-    },
-    {
-      "symbol": "NOW",
-      "sector": "Technology",
-      "returns": {
-        "daily": 0.3944588400989879,
-        "weekly": -0.7422271402016678,
-        "monthly": -12.990735266489084
-      }
-    },
-    {
-      "symbol": "NVDA",
-      "sector": "Technology",
-      "returns": {
-        "daily": -4.602665196023226,
-        "weekly": -4.454049348924483,
-        "monthly": -11.408953546758804
-      }
-    },
-    {
-      "symbol": "ADBE",
-      "sector": "Technology",
-      "returns": {
-        "daily": 1.6188730908721416,
-        "weekly": 0.3900741460055368,
-        "monthly": -9.071233471947092
+        "daily": null,
+        "weekly": null,
+        "monthly": null
       }
     },
     {
       "symbol": "MSFT",
       "sector": "Technology",
       "returns": {
-        "daily": 0.032695503812774085,
-        "weekly": 1.495081246683072,
-        "monthly": -5.806651854700751
+        "daily": null,
+        "weekly": null,
+        "monthly": null
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "sector": "Technology",
+      "returns": {
+        "daily": null,
+        "weekly": null,
+        "monthly": null
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "sector": "Technology",
+      "returns": {
+        "daily": null,
+        "weekly": null,
+        "monthly": null
+      }
+    },
+    {
+      "symbol": "META",
+      "sector": "Technology",
+      "returns": {
+        "daily": null,
+        "weekly": null,
+        "monthly": null
+      }
+    }
+  ],
+  "bottom_movers": [
+    {
+      "symbol": "AAPL",
+      "sector": "Technology",
+      "returns": {
+        "daily": null,
+        "weekly": null,
+        "monthly": null
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "sector": "Technology",
+      "returns": {
+        "daily": null,
+        "weekly": null,
+        "monthly": null
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "sector": "Technology",
+      "returns": {
+        "daily": null,
+        "weekly": null,
+        "monthly": null
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "sector": "Technology",
+      "returns": {
+        "daily": null,
+        "weekly": null,
+        "monthly": null
+      }
+    },
+    {
+      "symbol": "META",
+      "sector": "Technology",
+      "returns": {
+        "daily": null,
+        "weekly": null,
+        "monthly": null
       }
     }
   ],
   "sector_ranking": [
     {
-      "sector": "Automotive",
-      "avg_return": 0.831454106952819,
-      "count": 3
-    },
-    {
       "sector": "CEDEAR",
-      "avg_return": 0.7099511711394038,
+      "avg_return": 1.5546228058886122,
       "count": 21
     },
     {
-      "sector": "Technology",
-      "avg_return": -0.026038279958767063,
-      "count": 16
-    },
-    {
-      "sector": "Financials",
-      "avg_return": -3.20268136446763,
-      "count": 4
-    },
-    {
       "sector": "Crypto",
-      "avg_return": -14.553492632406892,
+      "avg_return": -14.71304124530421,
       "count": 11
     }
   ],
   "top_by_sector": {
-    "Technology": [
-      {
-        "symbol": "AVGO",
-        "return": 20.153395425100328,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "META",
-        "return": 15.648668517239294,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "MU",
-        "return": 12.08686287386418,
-        "type": "Unknown"
-      }
-    ],
-    "Automotive": [
-      {
-        "symbol": "GM",
-        "return": 6.001978628493854,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "F",
-        "return": 1.7059303898343092,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "TSLA",
-        "return": -5.213546697469706,
-        "type": "Unknown"
-      }
-    ],
-    "Financials": [
-      {
-        "symbol": "GS",
-        "return": -1.714906513273784,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "MS",
-        "return": -2.811834926731571,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "BAC",
-        "return": -3.689029573145719,
-        "type": "Unknown"
-      }
-    ],
     "Crypto": [
       {
         "symbol": "LTC-USD",
-        "return": -4.248730323835592,
+        "return": -4.041245438137542,
         "type": "Unknown"
       },
       {
         "symbol": "ETH-USD",
-        "return": -8.162871340798205,
+        "return": -8.251861965881002,
         "type": "Unknown"
       },
       {
         "symbol": "AVAX-USD",
-        "return": -12.423412340675387,
+        "return": -11.496436724164427,
         "type": "Unknown"
       }
     ],
     "CEDEAR": [
       {
         "symbol": "DISN.BA",
-        "return": 85.19732842022974,
+        "return": 88.74958407162865,
         "type": "Unknown"
       },
       {
         "symbol": "MU.BA",
-        "return": 10.952722797661774,
+        "return": 10.983488872936121,
         "type": "Unknown"
       },
       {
         "symbol": "AMZN.BA",
-        "return": 4.505928853754937,
+        "return": 4.901185770750982,
         "type": "Unknown"
       }
     ]
