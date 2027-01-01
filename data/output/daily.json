@@ -95,40 +95,35 @@
   ],
   "sector_ranking": [
     {
-      "sector": "Crypto",
-      "avg_return": 5.094062306104208,
-      "count": 11
+      "sector": "CEDEAR",
+      "avg_return": -0.17869198852379975,
+      "count": 20
     },
     {
-      "sector": "CEDEAR",
-      "avg_return": 4.225109854794173,
-      "count": 20
+      "sector": "Crypto",
+      "avg_return": -1.9348705206871173,
+      "count": 11
     }
   ],
   "top_by_sector": {
     "Crypto": [
       {
+        "symbol": "BNB-USD",
+        "return": -0.31598133131579553,
+        "type": "Unknown"
+      },
+      {
         "symbol": "ETH-USD",
-        "return": 7.014473323709036,
+        "return": -0.5491704950235876,
         "type": "Unknown"
       },
       {
-        "symbol": "BTC-USD",
-        "return": 6.562421013904163,
-        "type": "Unknown"
-      },
-      {
-        "symbol": "ADA-USD",
-        "return": 6.437841149011914,
+        "symbol": "LTC-USD",
+        "return": -0.730735982755526,
         "type": "Unknown"
       }
     ],
     "CEDEAR": [
-      {
-        "symbol": "DISN.BA",
-        "return": 88.07603686635946,
-        "type": "Unknown"
-      },
       {
         "symbol": "TSLA.BA",
         "return": 1.5765765765765716,
@@ -137,6 +132,11 @@
       {
         "symbol": "BABA.BA",
         "return": 0.8922880815806167,
+        "type": "Unknown"
+      },
+      {
+        "symbol": "MSFT.BA",
+        "return": 0.6731488406880981,
         "type": "Unknown"
       }
     ]
